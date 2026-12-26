@@ -6,5 +6,6 @@ Copyright 2026 Tanomi
 
 This product is a modified version of Emree - Local AI (https://github.com/viettranx/emree-app).
 Tanomi changed files of that project: the name, the icon, the sample assistants, some of the wording,
-how meeting minutes name the owner of a task, the licence texts and the scripts that make the packages,
+how meeting minutes name the owner of a task, the look of the screens, the fonts, the faces of the assistants,
+the licence texts and the scripts that make the packages,
 and turned off automatic updates. Emree and its contributors do not make or support kanō.

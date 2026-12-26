@@ -15,8 +15,8 @@ Trên Mac
 --------
 1. Mở tệp kano-mac-arm64.dmg, kéo kanō vào thư mục Applications.
 2. Mở kanō từ Applications. Máy báo không mở được: bấm Xong, trên máy cũ hơn là Huỷ (đừng bấm Chuyển vào thùng rác).
-3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên kanō, rồi nhập mật khẩu của máy.
-4. Mở kanō lại và bấm Mở. Từ lần sau mở như app thường.
+3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên kanō. Nút này chỉ hiện sau khi bạn đã thử mở ở bước 2.
+4. Hộp "Mở kanō?" hiện ra: bấm "Vẫn mở" (đừng bấm nút xanh Chuyển vào Thùng rác), rồi nhập mật khẩu của máy. Từ lần sau mở như app thường.
 
 Trên Windows
 ------------
@@ -47,8 +47,8 @@ On a Mac
 --------
 1. Open kano-mac-arm64.dmg and drag kanō into the Applications folder.
 2. Open kanō from Applications. The Mac says it cannot open it: click Done, or Cancel on an older Mac (do not click Move to Trash).
-3. Open System Settings > Privacy & Security, scroll down to Security, click "Open Anyway" next to kanō, and enter your Mac's password.
-4. Open kanō again and click Open. From then on it opens like any other app.
+3. Open System Settings > Privacy & Security, scroll down to Security, click "Open Anyway" next to kanō. The button is only there after you tried to open the app in step 2.
+4. A box asks whether to open kanō: click "Open Anyway" (not the blue Move to Trash button), then enter your Mac's password. From then on it opens like any other app.
 
 On Windows
 ----------
