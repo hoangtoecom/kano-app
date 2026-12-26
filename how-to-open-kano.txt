@@ -1,9 +1,9 @@
-kanō: cách mở lần đầu
+Kanō: cách mở lần đầu
 =======================
 
 Vì sao máy báo cảnh báo
 -----------------------
-kanō chưa có chữ ký trả phí của Apple và Microsoft, nên lần đầu mở máy sẽ báo là không biết ai làm ra app. Đây là cảnh báo chung cho mọi app chưa mua chữ ký, không có nghĩa là app hỏng.
+Kanō chưa có chữ ký trả phí của Apple và Microsoft, nên lần đầu mở máy sẽ báo là không biết ai làm ra app. Đây là cảnh báo chung cho mọi app chưa mua chữ ký, không có nghĩa là app hỏng.
 
 Chỉ tải bằng nút tải trên ai.tanomi.vn (nút này dẫn tới trang GitHub của Tanomi). Tải từ nơi khác thì đừng mở.
 Trước khi mở, bạn nên đối chiếu mã SHA-256 của tệp vừa tải với mã ghi trong tệp SHA256SUMS ở trang tải. Hai mã phải giống hệt nhau.
@@ -13,16 +13,16 @@ Tệp nằm ở thư mục khác thì thay phần Downloads trong lệnh.
 
 Trên Mac
 --------
-1. Mở tệp kano-mac-arm64.dmg, kéo kanō vào thư mục Applications.
-2. Mở kanō từ Applications. Máy báo không mở được: bấm Xong, trên máy cũ hơn là Huỷ (đừng bấm Chuyển vào thùng rác).
-3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên kanō. Nút này chỉ hiện sau khi bạn đã thử mở ở bước 2.
-4. Hộp "Mở kanō?" hiện ra: bấm "Vẫn mở" (đừng bấm nút xanh Chuyển vào Thùng rác), rồi nhập mật khẩu của máy. Từ lần sau mở như app thường.
+1. Mở tệp kano-mac-arm64.dmg, kéo Kanō vào thư mục Applications.
+2. Mở Kanō từ Applications. Máy báo không mở được: bấm Xong, trên máy cũ hơn là Huỷ (đừng bấm Chuyển vào thùng rác).
+3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên Kanō. Nút này chỉ hiện sau khi bạn đã thử mở ở bước 2.
+4. Hộp "Mở Kanō?" hiện ra: bấm "Vẫn mở" (đừng bấm nút xanh Chuyển vào Thùng rác), rồi nhập mật khẩu của máy. Từ lần sau mở như app thường.
 
 Trên Windows
 ------------
 1. Chạy tệp kano-windows-x64-setup.exe.
 2. Nếu hiện màn hình xanh "Windows đã bảo vệ PC của bạn": bấm "Thông tin thêm", rồi bấm "Vẫn chạy".
-3. Cài xong, mở kanō từ Start.
+3. Cài xong, mở Kanō từ Start.
 
 Đừng làm
 --------
@@ -30,12 +30,12 @@ Trên Windows
 
 =======================
 
-kanō: how to open it the first time
+Kanō: how to open it the first time
 =====================================
 
 Why the computer warns you
 --------------------------
-kanō has no paid signature from Apple or Microsoft, so the first time you open it the computer says it does not know who made the app. Every app without a paid signature gets this warning. It does not mean the app is broken.
+Kanō has no paid signature from Apple or Microsoft, so the first time you open it the computer says it does not know who made the app. Every app without a paid signature gets this warning. It does not mean the app is broken.
 
 Download only with the button on ai.tanomi.vn (it leads to the GitHub page of Tanomi). Do not open a copy from anywhere else.
 Before you open it, compare the SHA-256 code of the file you downloaded with the one in the file SHA256SUMS on the download page. The two codes must be exactly the same.
@@ -45,16 +45,16 @@ If the file is in another folder, change the Downloads part of the command.
 
 On a Mac
 --------
-1. Open kano-mac-arm64.dmg and drag kanō into the Applications folder.
-2. Open kanō from Applications. The Mac says it cannot open it: click Done, or Cancel on an older Mac (do not click Move to Trash).
-3. Open System Settings > Privacy & Security, scroll down to Security, click "Open Anyway" next to kanō. The button is only there after you tried to open the app in step 2.
-4. A box asks whether to open kanō: click "Open Anyway" (not the blue Move to Trash button), then enter your Mac's password. From then on it opens like any other app.
+1. Open kano-mac-arm64.dmg and drag Kanō into the Applications folder.
+2. Open Kanō from Applications. The Mac says it cannot open it: click Done, or Cancel on an older Mac (do not click Move to Trash).
+3. Open System Settings > Privacy & Security, scroll down to Security, click "Open Anyway" next to Kanō. The button is only there after you tried to open the app in step 2.
+4. A box asks whether to open Kanō: click "Open Anyway" (not the blue Move to Trash button), then enter your Mac's password. From then on it opens like any other app.
 
 On Windows
 ----------
 1. Run the file kano-windows-x64-setup.exe.
 2. If the blue screen "Windows protected your PC" appears: click "More info", then click "Run anyway".
-3. When it is installed, open kanō from the Start menu.
+3. When it is installed, open Kanō from the Start menu.
 
 Do not
 ------
