@@ -6,7 +6,7 @@ Vì sao máy báo cảnh báo
 Kanō chưa có chữ ký trả phí của Apple và Microsoft, nên lần đầu mở máy sẽ báo là không biết ai làm ra app. Đây là cảnh báo chung cho mọi app chưa mua chữ ký, không có nghĩa là app hỏng.
 
 Chỉ tải bằng nút tải trên ai.tanomi.vn (nút này dẫn tới trang GitHub của Tanomi). Tải từ nơi khác thì đừng mở.
-Trước khi mở, bạn nên đối chiếu mã SHA-256 của tệp vừa tải với mã ghi trong tệp SHA256SUMS ở trang tải. Hai mã phải giống hệt nhau.
+Trước khi mở, anh chị nên đối chiếu mã SHA-256 của tệp vừa tải với mã ghi trong tệp SHA256SUMS ở trang tải. Hai mã phải giống hệt nhau.
   Mac (mở Terminal):    shasum -a 256 ~/Downloads/kano-mac-arm64.dmg
   Windows (PowerShell): Get-FileHash "$HOME\Downloads\kano-windows-x64-setup.exe"
 Tệp nằm ở thư mục khác thì thay phần Downloads trong lệnh.
@@ -15,7 +15,7 @@ Trên Mac
 --------
 1. Mở tệp kano-mac-arm64.dmg, kéo Kanō vào thư mục Applications.
 2. Mở Kanō từ Applications. Máy báo không mở được: bấm Xong, trên máy cũ hơn là Huỷ (đừng bấm Chuyển vào thùng rác).
-3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên Kanō. Nút này chỉ hiện sau khi bạn đã thử mở ở bước 2.
+3. Mở Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống mục Bảo mật, bấm "Vẫn mở" cạnh tên Kanō. Nút này chỉ hiện sau khi anh chị đã thử mở ở bước 2.
 4. Hộp "Mở Kanō?" hiện ra: bấm "Vẫn mở" (đừng bấm nút xanh Chuyển vào Thùng rác), rồi nhập mật khẩu của máy. Từ lần sau mở như app thường.
 
 Trên Windows
